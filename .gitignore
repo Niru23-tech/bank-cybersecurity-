@@ -1,0 +1,35 @@
+# Python / Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+backend/venv/
+env/
+.venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.output/
+
+# Environment / Secret Files
+.env
+backend/.env
+frontend/.env.local
+*.env
+
+# SQLite / Database
+*.db
+*.sqlite
+*.sqlite3
+bank_cybersecurity.db
+backend/bank_cybersecurity.db
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
